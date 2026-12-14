@@ -1,29 +1,37 @@
-<div align="center">
+<h1 align="center">Jarvixxx · جارویکس</h1>
 
-# 🧪 جارویکس — Jarvixxx
+<p align="center">نسخهٔ دوزبانهٔ صفحهٔ معرفی جارویکس و رزومه‌ساز رساکس.<br />A bilingual project directory built with HTML, Canvas and JavaScript.</p>
 
-**آزمایشگاه ساخت محصولات وب — از ایده تا محصول، با استاندارد حرفه‌ای**
+<p align="center"><a href="fa.html">سورس فارسی</a> &nbsp; · &nbsp; <a href="index.html">English source</a> &nbsp; · &nbsp; <a href="https://github.com/Daronely/resux">Resux</a> &nbsp; · &nbsp; <a href="https://github.com/Daronely/keepux">Keepux</a></p>
 
-[![Live](https://img.shields.io/badge/🟢_Live-jx3.ir-59c2e6?style=for-the-badge)](https://jx3.ir/)
-[![First Product](https://img.shields.io/badge/محصول_اول-رساکس_(رزومه‌ساز)-4fd1a5?style=for-the-badge)](https://resux.jx3.ir/)
-[![License](https://img.shields.io/badge/License-MIT-e8b96b?style=for-the-badge)](LICENSE)
+<p align="center"><a href="docs/images/home-fa.png"><img src="docs/images/home-fa.png" width="100%" alt="صفحهٔ فارسی جارویکس با حروف متحرک روی بوم و پیوندهای پروژه‌ها" /></a></p>
 
-**هاب پروژه‌ها + صفحه‌ی اصلی برند** — هر پروژه‌ای که از این به بعد ساخته می‌شود، از اینجا لینک و معرفی می‌شود.
+<details>
+<summary><b>English home page</b></summary>
 
-</div>
+![Jarvixxx landing page in English](docs/images/home-en.png)
 
----
+</details>
 
-## اینجا کجاست؟
+## شروع سریع
 
-جارویکس خط تولید محصولات وب است: ایده‌ها را از **زمین آزمایش** عبور می‌دهیم و فقط چیزهایی که از آزمونِ واقعی سربلند بیرون بیایند را به محصول تبدیل می‌کنیم — در دو مسیر موازی:
+<p dir="rtl" align="right">از ریشهٔ پروژه یک سرور PHP اجرا کن. صفحهٔ اصلی انگلیسی است و نسخهٔ فارسی از مسیر <code>fa.html</code> باز می‌شود. برای فرم تماس، پشتیبانی SQLite را در PHP فعال کن.</p>
 
-| مسیر | برای چه کسی؟ | نمونه |
-|---|---|---|
-| 🟢 **متن‌باز و رایگان** | تازه‌کارها، جامعه، یادگیری | [رساکس — رزومه‌ساز](https://resux.jx3.ir/) |
-| 🟡 **تجاری و آماده** | کسب‌وکارها، برندها | Studio Pack (به‌زودی) |
+```sh
+git clone https://github.com/Daronely/jarvixxx.git
+cd jarvixxx
+php -S 127.0.0.1:3035
+```
 
-اولین محصول، [**رساکس**](https://resux.jx3.ir/) است: رزومه‌ساز آنلاین فارسی/انگلیسی با خروجی PDF برداری — کاملاً رایگان و متن‌باز.
+[English](http://127.0.0.1:3035/) · [فارسی](http://127.0.0.1:3035/fa.html)
+
+## راهنمای کد
+
+| بخش | فایل |
+| --- | --- |
+| صفحهٔ انگلیسی و فارسی | [index.html](index.html) · [fa.html](fa.html) |
+| حرکت ذرات، اسکرول و تعامل با کارت‌ها | [main.js](assets/js/main.js) |
+| پردازش پیام‌های فرم تماس | [contact.php](api/contact.php) |
 
 ## معماری صفحه (چه چیزهایی داخلش است)
 
@@ -54,14 +62,6 @@
 └── .htaccess               # کش + هدرهای امنیتی
 ```
 
-## اجرا
-
-هیچ build-step‌ای وجود ندارد؛ فایل‌ها را روی هر هاست Apache/LiteSpeed بریزید و تمام. برای توسعه‌ی محلی:
-
-```bash
-php -S localhost:8899 -t .
-```
-
 ## نقشه‌ی راه
 
 - [x] **رساکس** — رزومه‌ساز آنلاین ([لایو](https://resux.jx3.ir/) · [گیت‌هاب](https://github.com/Daronely/resux))
@@ -69,7 +69,7 @@ php -S localhost:8899 -t .
 - [ ] Build Log — ثبت قدم‌به‌قدم ساخت پروژه‌ها برای یادگیری
 - [ ] Studio Pack — بسته‌های تجاری آماده برای کسب‌وکارها
 
-ایده‌ای داری که ارزش ساختن دارد؟ [بفرست](https://jx3.ir/#contact) — اگر از آزمایشگاه ما عبور کند، به محصول واقعی تبدیل می‌شود.
+ایده‌ای داری که ارزش ساختن دارد؟ [بفرست](https://github.com/Daronely/jarvixxx/issues) — اگر از آزمایشگاه ما عبور کند، به محصول واقعی تبدیل می‌شود.
 
 ---
 
